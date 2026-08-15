@@ -1,4 +1,4 @@
-# ⚓ Submerge Mode
+# Submerge Mode
 
 <div align="center">
   <br>

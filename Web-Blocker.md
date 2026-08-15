@@ -1,4 +1,4 @@
-# 🛡️ Web Blocker
+# Web Blocker
 
 <div align="center">
   <br>

@@ -1,4 +1,4 @@
-# 📊 Project Stats
+# Project Stats
 
 ### The Philosophy
 Tracking your time shouldn't require opening a massive spreadsheet or paying for a subscription. Deep Dive believes in private, local, and automatic time tracking so you can visualize your deep work without any extra effort.
