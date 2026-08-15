@@ -1,8 +1,12 @@
 ### Welcome
 * [Home](Home)
 
-### Documentation
-* [How to Use](How-to-Use)
+### Core Features
+* [Submerge Mode](Submerge-Mode)
+* [Web Blocker](Web-Blocker)
+* [Project Stats](Project-Stats)
+
+### Brand & Design
 * [Brand Guidelines](BRANDING)
 
 ### Links

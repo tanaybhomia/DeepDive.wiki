@@ -5,6 +5,8 @@ Deep Dive is a focused productivity application built natively for the GNOME des
 This Wiki serves as the central documentation hub for both users and developers. Use the sidebar on the right to navigate through the official brand guidelines and detailed user manuals.
 
 ## Quick Links
-- [How to Use Deep Dive](How-to-Use)
+- [Submerge Mode](Submerge-Mode)
+- [Web Blocker](Web-Blocker)
+- [Project Stats](Project-Stats)
 - [Brand & Feature Guidelines](Branding)
 - [Official Website](https://tanaybhomia.github.io/Plumb/)
