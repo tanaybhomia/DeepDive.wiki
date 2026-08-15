@@ -1,5 +1,11 @@
 # 🛡️ Web Blocker
 
+<div align="center">
+  <br>
+  <img src="https://raw.githubusercontent.com/tanaybhomia/Plumb/main/docs/assets/images/DarkMode/AdblockerDark.png" alt="Web Blocker Interface" style="max-width: 100%; height: auto; border-radius: 12px;">
+  <br><br>
+</div>
+
 ### The Philosophy
 Willpower is finite. Instead of relying on yourself to not open a new tab, the Web Blocker takes the decision out of your hands. By blocking access at the system level, it ensures that even if you try to visit a distracting site, it simply won't load.
 
