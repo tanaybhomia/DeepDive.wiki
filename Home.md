@@ -1,7 +1,11 @@
 # Welcome to the Deep Dive Wiki!
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tanaybhomia/Plumb/main/docs/images/1-hero.png" alt="Deep Dive Main Interface" style="max-width: 100%; height: auto;">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanaybhomia/Plumb/main/docs/websiteimages/DarkMode/heroDark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanaybhomia/Plumb/main/docs/websiteimages/LightMode/heroLight.png">
+    <img alt="Deep Dive Main Interface" src="https://raw.githubusercontent.com/tanaybhomia/Plumb/main/docs/websiteimages/DarkMode/heroDark.png" style="max-width: 100%; height: auto;">
+  </picture>
 </div>
 
 Deep Dive is a focused productivity application built natively for the GNOME desktop environment. It goes beyond standard Pomodoro timers by introducing strict mechanisms designed to prevent cheating and enforce true deep work.
