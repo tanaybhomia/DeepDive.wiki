@@ -1,14 +1,10 @@
 ### Welcome
 * [Home](Home)
 
-### Core Features
-* [Submerge Mode](Submerge-Mode)
-* [Web Blocker](Web-Blocker)
-* [Project Stats](Project-Stats)
-
-### Brand & Design
+### Documentation
+* [How to Use](How-to-Use)
 * [Brand Guidelines](BRANDING)
 
 ### Links
-* [Source Code](https://github.com/tanaybhomia/Plumb)
-* [Flathub](https://flathub.org/apps/io.github.tanaybhomia.Plumb)
+* [Source Code](https://github.com/tanaybhomia/DeepDive)
+* [Flathub](https://flathub.org/apps/io.github.tanaybhomia.DeepDive)
